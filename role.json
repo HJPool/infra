@@ -1,0 +1,15 @@
+{
+    "name": "ProxyServer",
+    "objects": [
+        {
+            "name": "Prepare IIS",
+            "type": "DSC_config",
+            "file": "./iis.dsc.json"
+        },
+        {
+            "name": "Setup ARR",
+            "type": "DSC_config",
+            "file": "./arr.dsc.json"
+        }
+    ]
+}

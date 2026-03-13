@@ -1,0 +1,317 @@
+{
+      "$schema": "https://aka.ms/dsc/schemas/v3/bundled/configuration.json",
+      "resources": [
+            {
+                  "name": "InstallIIS",
+                  "type": "Microsoft.Windows/WindowsPowerShell",
+                  "properties": {
+                        "resources": [
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-WebServer",
+                                    "properties": {
+                                          "Name": "Web-WebServer",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-ASP",
+                                    "properties": {
+                                          "Name": "Web-ASP",
+                                          "Ensure": "Absent"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-ASP-Net",
+                                    "properties": {
+                                          "Name": "Web-ASP-Net",
+                                          "Ensure": "Absent"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-AppInit",
+                                    "properties": {
+                                          "Name": "Web-AppInit",
+                                          "Ensure": "Absent"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Net-Ext",
+                                    "properties": {
+                                          "Name": "Web-Net-Ext",
+                                          "Ensure": "Absent"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Common-Http",
+                                    "properties": {
+                                          "Name": "Web-Common-Http",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-CGI",
+                                    "properties": {
+                                          "Name": "Web-CGI",
+                                          "Ensure": "Absent"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Default-Doc",
+                                    "properties": {
+                                          "Name": "Web-Default-Doc",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Http-Errors",
+                                    "properties": {
+                                          "Name": "Web-Http-Errors",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Static-Content",
+                                    "properties": {
+                                          "Name": "Web-Static-Content",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Http-Redirect",
+                                    "properties": {
+                                          "Name": "Web-Http-Redirect",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Health",
+                                    "properties": {
+                                          "Name": "Web-Health",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Http-Logging",
+                                    "properties": {
+                                          "Name": "Web-Http-Logging",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Http-Tracing",
+                                    "properties": {
+                                          "Name": "Web-Http-Tracing",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Performance",
+                                    "properties": {
+                                          "Name": "Web-Performance",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Stat-Compression",
+                                    "properties": {
+                                          "Name": "Web-Stat-Compression",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Security",
+                                    "properties": {
+                                          "Name": "Web-Security",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Filtering",
+                                    "properties": {
+                                          "Name": "Web-Filtering",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Basic-Auth",
+                                    "properties": {
+                                          "Name": "Web-Basic-Auth",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Client-Auth",
+                                    "properties": {
+                                          "Name": "Web-Client-Auth",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Digest-Auth",
+                                    "properties": {
+                                          "Name": "Web-Digest-Auth",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Cert-Auth",
+                                    "properties": {
+                                          "Name": "Web-Cert-Auth",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-IP-Security",
+                                    "properties": {
+                                          "Name": "Web-IP-Security",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Url-Auth",
+                                    "properties": {
+                                          "Name": "Web-Url-Auth",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Windows-Auth",
+                                    "properties": {
+                                          "Name": "Web-Windows-Auth",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-App-Dev",
+                                    "properties": {
+                                          "Name": "Web-App-Dev",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Net-Ext45",
+                                    "properties": {
+                                          "Name": "Web-Net-Ext45",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Asp-Net45",
+                                    "properties": {
+                                          "Name": "Web-Asp-Net45",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-ISAPI-Ext",
+                                    "properties": {
+                                          "Name": "Web-ISAPI-Ext",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-ISAPI-Filter",
+                                    "properties": {
+                                          "Name": "Web-ISAPI-Filter",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-WebSockets",
+                                    "properties": {
+                                          "Name": "Web-WebSockets",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Mgmt-Tools",
+                                    "properties": {
+                                          "Name": "Web-Mgmt-Tools",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Mgmt-Console",
+                                    "properties": {
+                                          "Name": "Web-Mgmt-Console",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Mgmt-Service",
+                                    "properties": {
+                                          "Name": "Web-Mgmt-Service",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "WAS",
+                                    "properties": {
+                                          "Name": "WAS",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "WAS-Process-Model",
+                                    "properties": {
+                                          "Name": "WAS-Process-Model",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "WAS-Config-APIs",
+                                    "properties": {
+                                          "Name": "WAS-Config-APIs",
+                                          "Ensure": "Present"
+                                    }
+                              },
+                              {
+                                    "type": "PSDesiredStateConfiguration/WindowsFeature",
+                                    "name": "Web-Includes",
+                                    "properties": {
+                                          "Name": "Web-Includes",
+                                          "Ensure": "Absent"
+                                    }
+                              }
+                        ]
+                  }
+            }
+      ]
+}
