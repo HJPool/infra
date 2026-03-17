@@ -1,0 +1,29 @@
+{
+    "roles" : [
+        {
+            "name": "ProxyServer",
+            "actions": [
+                {
+                    "name": "Prepare IIS",
+                    "type": "DSC_config",
+                    "file": "./iis.dsc.json"
+                },
+                {
+                    "name": "Setup ARR",
+                    "type": "DSC_config",
+                    "file": "./arr.dsc.json"
+                }
+            ]
+        },
+        {
+            "name": "WebServer",
+            "actions": [
+                {
+                    "name": "Prepare IIS",
+                    "type": "DSC_config",
+                    "file": "./iis.dsc.json"
+                }                
+            ]
+        }
+    ]
+}
